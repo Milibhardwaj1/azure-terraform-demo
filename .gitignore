@@ -1,0 +1,4 @@
+.terraform.lock.hcl
+.terraform/
+var.sh
+3-tier-terraform.code-workspace
